@@ -1,0 +1,255 @@
+@import url(./vars.css);
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  font-size: var(--main-font-size);
+  font-family: var(--main-font-family);
+  background: var(--main-background);
+  color: var(--main-font-color);
+}
+.container {
+  max-width: var(--container-width);
+  padding: 0 15px;
+  margin: 0 auto;
+}
+.header {
+  padding: 20px 0;
+  background: var(--background-btn);
+  color: var(--main-background);
+  text-align: center;
+}
+.main {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.section {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.side {
+  width: 570px;
+  background-color: #fff;
+  border-radius: var(--main-border-radius);
+  padding: 35px 35px 15px 35px;
+}
+.title_2 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1, 3333;
+  color: #1c1c1c;
+  margin-bottom: 20px;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.center {
+  justify-content: center;
+  gap: 20px;
+}
+.left {
+  justify-content: start;
+}
+.col {
+  display: flex;
+  flex-direction: column;
+}
+.col_half {
+  width: 50%;
+}
+.label {
+  line-height: 1.47;
+  margin-bottom: 7px;
+}
+input {
+  border-radius: var(--main-border-radius);
+  border: 1px solid #969696;
+  font-size: inherit;
+  height: 38px;
+  padding: 0 10px;
+}
+input:focus-visible {
+  outline: none;
+}
+.text {
+  margin-top: 7px;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 138%;
+  letter-spacing: -0.01em;
+}
+.col_full {
+  width: 100%;
+}
+
+/* ---------- GENDER --------------------- */
+.form__gender {
+  margin-bottom: 20px;
+}
+
+.gender__item {
+  display: flex;
+  gap: 1vw;
+  justify-content: flex-start;
+}
+
+.gender__item label {
+  display: flex;
+  align-items: center;
+}
+
+.gender__check {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  margin-right: 15px;
+  border-radius: 50%;
+  border: 1px solid #e4e4e4;
+}
+
+.gender__check::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  box-shadow: 0 0 0px 5px #007bff inset;
+  opacity: 0;
+  transition: all 0.3s;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+input[type="radio"]:checked ~ .gender__check::after {
+  opacity: 1;
+}
+
+/* ----------- BUTTON --------------------------- */
+.btn {
+  background-color: #007bff;
+  color: #fff;
+  border-radius: 6px;
+  border: none;
+  padding: 8px 10px;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 147%;
+  letter-spacing: -0.01em;
+  text-align: center;
+  cursor: pointer;
+}
+.btn_full {
+  width: 100%;
+}
+.btn_min {
+  width: 150px;
+}
+.btn-reset {
+  background-color: transparent;
+  background: url(../img/reset.svg) 50% no-repeat;
+  border: 1px solid var(--main-font-color);
+  border-radius: var(--main-border-radius);
+  width: 30px;
+  height: 30px;
+}
+.privacy {
+  text-align: center;
+  margin: 0 35px;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 138%;
+  letter-spacing: -0.01em;
+  color: #969696;
+}
+.privacy-link {
+  color: #007bff;
+  text-decoration: none;
+}
+.form-footer {
+  border-top: 1px solid #e4e4e4;
+  padding-top: 20px;
+  text-align: center;
+}
+.form-footer__link {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 147%;
+  letter-spacing: -0.01em;
+  color: #545454;
+  text-decoration: none;
+}
+.login {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 147%;
+  letter-spacing: -0.01em;
+  color: #007bff;
+}
+
+/* ------------ SELECT ---------------- */
+
+.select {
+  appearance: none;
+  padding: 8px 10px;
+  width: 245px;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 147%;
+  letter-spacing: -0.01em;
+  color: var(--main-font-color);
+  border: 1px solid var(--main-font-color);
+  border-radius: var(--main-border-radius);
+  outline: none;
+  transition: all 0.5s;
+  background-image: url(../img/arrows.svg);
+  background-repeat: no-repeat;
+  background-size: 11px 14px;
+  background-position: 220px;
+}
+.select:hover {
+  border: 1px solid #6e6d6d;
+  cursor: pointer;
+}
+.selected {
+  display: none;
+}
+
+/* --------- CIDE RIGHT ----------------- */
+.info {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+}
+.download {
+  position: relative;
+}
+.download_file {
+  position: relative;
+  opacity: 0;
+  width: 138px;
+  height: 30px;
+  border: 1px solid #000;
+  cursor: pointer;
+}
+.download_label {
+  position: absolute;
+  border: 1px solid #969696;
+  border-radius: var(--main-border-radius);
+  width: 100%;
+  height: 100%;
+  background: url(../img/download.svg) 90% no-repeat;
+  background-size: 13px 12px;
+}
